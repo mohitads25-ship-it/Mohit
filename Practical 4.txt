@@ -1,0 +1,10 @@
+<html>
+<body>
+<table border="1">
+<tr><th>Name</th><th>Marks</th>
+</tr>
+<tr><td>Rahul</td><td>80</td></tr>
+<tr><td>Aman</td><td>75</td></tr>
+</table>
+</body>
+</html>
