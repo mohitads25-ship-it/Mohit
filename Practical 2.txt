@@ -1,0 +1,9 @@
+<html>
+<body>
+<header><h1>Web Lab</h1></header>
+<p><b>Bold</b> <i>Italic</i>
+<U>Underline</u></p>
+<hr>
+<footer>SBJITMR</footer>
+</body>
+</html>
